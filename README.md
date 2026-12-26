@@ -15,19 +15,50 @@
 | [主詞彙表](wugniu_soutseu.zytie.dict.yaml) | 6,756 | 每個字的聲韻組合都見於單字表 |
 | [異讀詞彙表](wugniu_soutseu.zytie.extra.dict.yaml) | 476 | 至少有一個字或讀音未見於單字表 |
 
-同一詞形有多種拼音時分別計數。兩表合計 7,232 組編碼，共 7,188 個不同詞形。異讀的分類僅反映詞典與單字表的差異，不判定讀音正誤，也不改動單字表。
+同一詞形有多種拼音時分別計數。兩表合計 7,232 組編碼，共 7,188 個不同詞形。異讀的分類僅反映詞典與單字表的差異，不判定讀音正誤，也不改動原有單字及讀音。
 
-### 使用方法
+### 安裝蘇州方案及《蘇州方言詞典》詞彙表
 
-將要使用的詞彙表放在 Rime 用戶目錄中，與 `wugniu_soutseu.dict.yaml` 放在一起。在該單字表檔頭的 `use_preset_vocabulary: true` 與 `...` 之間加入以下三行，然後重新部署 Rime。若只用主詞彙表，省略最後一行即可。
+#### 複製檔案
+
+將所需檔案放在同一個 Rime 用戶目錄中。反查功能需要朙月拼音（`luna_pinyin`）和五筆畫（`stroke`）。
+
+- **首次安裝**時，使用主詞彙表請複製前三個檔案。若要同時使用異讀詞彙表，請複製全部四個檔案。
+- **已安裝「吳語（蘇州）」**時，保留原方案和單字表，只需複製所選的詞彙表。請先備份自行修改的單字表，再按下文設定載入清單。
+
+| 檔案 | 用途 |
+| --- | --- |
+| [wugniu_soutseu.schema.yaml](wugniu_soutseu.schema.yaml) | 「吳語（蘇州）」輸入方案 |
+| [wugniu_soutseu.dict.yaml](wugniu_soutseu.dict.yaml) | 單字表，在此設定要載入的詞彙表 |
+| [wugniu_soutseu.zytie.dict.yaml](wugniu_soutseu.zytie.dict.yaml) | 主詞彙表 |
+| [wugniu_soutseu.zytie.extra.dict.yaml](wugniu_soutseu.zytie.extra.dict.yaml) | 異讀詞彙表（可選） |
+
+#### 啓用蘇州方案
+
+已能選用「吳語（蘇州）」的用戶可跳過此步。首次安裝時，在用戶目錄的 `default.custom.yaml` 中加入以下設定。若已有 `patch`，請合併到原節點。若已有方案清單，僅在清單末尾追加 `- schema: wugniu_soutseu`。
 
 ```yaml
-import_tables:
-  - wugniu_soutseu.zytie
-  - wugniu_soutseu.zytie.extra
+patch:
+  "schema_list/+":
+    - schema: wugniu_soutseu
 ```
 
-如已有 `import_tables`，將所需的表名加入原有列表即可。啓用主詞彙表後，可輸入 `uante` 試打「橫單」。
+#### 選用詞彙表
+
+複製詞彙表後，打開 `wugniu_soutseu.dict.yaml`，在檔頭找到以下三行。
+
+```yaml
+#import_tables:
+#  - wugniu_soutseu.zytie
+#  - wugniu_soutseu.zytie.extra
+```
+
+- **只用主詞彙表**時，去掉前兩行開頭的 `#`，保留第三行的 `#`。
+- **同時使用兩表**時，去掉三行開頭的 `#`。
+
+請保留 `#` 後的空格。若沿用舊版單字表，請先將這三行複製到 `use_preset_vocabulary: true` 與 `...` 之間。若已有 `import_tables`，只需將所選的列表項去掉 `#` 後加入原有清單。
+
+重新部署 Rime，選擇「吳語（蘇州）」。啓用主詞彙表後，可輸入 `uante` 試打「橫單」（簡體顯示爲「横单」）。
 
 ### 資料來源及校對
 

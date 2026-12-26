@@ -10,6 +10,11 @@ name: wugniu_soutseu
 version: "2020.05.18"
 sort: by_weight
 use_preset_vocabulary: true
+# 《蘇州方言詞典》詞彙表（可選）
+# 複製所需檔案後，去掉下方前兩行開頭的 # 可啓用主表，三行全去則兼用異讀表。
+#import_tables:
+#  - wugniu_soutseu.zytie
+#  - wugniu_soutseu.zytie.extra
 ...
 
 資	tsy1
