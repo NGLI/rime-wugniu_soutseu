@@ -1,0 +1,975 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 蘇州吳語拼音輸入方案・異讀詞彙表
+#
+# 作者：匿名作者
+# 協助整理：OpenAI Codex
+#
+# 版權聲明：
+#   整理者就其享有的著作權及相關權利，採用 CC0 1.0 Universal。
+#   https://creativecommons.org/publicdomain/zero/1.0/
+#
+# 資料來源：
+#   《蘇州方言詞典》
+#   《現代漢語方言大詞典》
+#
+# 《蘇州方言詞典》詞彙（含單字表未收的字或讀音）。每條上方標原書印頁。
+---
+name: wugniu_soutseu.zytie.extra
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+# 第1頁
+紫草葉	tsy tsau yiq
+# 第1頁
+紫菜	tsy tse
+# 第4頁
+師姑堂	sy kou dan
+# 第4頁
+推屎克螂	theu sy kheq laon
+# 第5頁
+四勿象	sy feq zian
+# 第5頁
+四海龍王	syu he lon waon
+# 第5頁
+四腳蛇	sy ciaeq zo
+# 第5頁
+瓷器店	zy ci tie
+# 第5頁
+鰣魚	zy ng
+# 第6頁
+玀玀	lo lo
+# 第6頁
+示字旁	zy zy paon
+# 第6頁
+自鳴鐘	zy min tson
+# 第6頁
+豬玀	tsyu lo
+# 第8頁
+吹風	tsyu fon
+# 第9頁
+水架椿	syu ka tsaon
+# 第9頁
+胖眼婆	phan nge bu
+# 第11頁
+時鮮貨	zy sie hen
+# 第12頁
+樹椿	zyu tsaon
+# 第12頁
+豎心旁	zyu sin paon
+# 第14頁
+眉花眼笑	mi ho ngeu siau
+# 第14頁
+米子蘭	mi tsy leu
+# 第14頁
+迷露散	mi lou seu
+# 第14頁
+迷露開	mi lou keu
+# 第15頁
+味之素	vi tsy sou
+# 第16頁
+地藏王	di zan wan
+# 第17頁
+利市布	li zyu pu
+# 第17頁
+旅遊鞋	li yeu ba
+# 第18頁
+姊妹	tsi meu
+# 第18頁
+理髮椅	li faeq yi
+# 第18頁
+祭菜	tsi ven
+# 第18頁
+超盤牙	tshau boe ng
+# 第19頁
+故世	ken syu
+# 第20頁
+死人額骨頭	si gnin ngaeq kueq deu
+# 第20頁
+雞頭暈	ci deu uen
+# 第20頁
+雞黃皮	ci wan bi
+# 第20頁
+鷄毛當令箭	ci mau taon lin sie
+# 第21頁
+寄囡五	ci ngoe ng
+# 第21頁
+機器	ci ci
+# 第21頁
+機器腳踏車	ci ci ciaq daeq tsho
+# 第21頁
+翨𦑜	ci kaeq
+# 第22頁
+氣窗	chi tshan
+# 第22頁
+汽車夫	chi tso fu
+# 第23頁
+二下巴	gni gho bo
+# 第23頁
+二阿哥	gni eq kou
+# 第24頁
+二艙	gni tshan
+# 第24頁
+尾巴椿骨	gni po tsaon kueq
+# 第24頁
+耳朵旁	gni tou paon
+# 第25頁
+衣字旁	i zy paon
+# 第27頁
+普濟堂	phu tsi dan
+# 第27頁
+破靴黨	phu shio tan
+# 第27頁
+薄荷糕	bu hou kau
+# 第28頁
+斧頭黨	fu deu daon
+# 第29頁
+女婿	jiu siu
+# 第30頁
+吧兒狗	pa er keu
+# 第30頁
+羽毛球	iu mau jioe
+# 第30頁
+芋艿	iu naeq
+# 第30頁
+雨勿落哉	yu feq loq tse
+# 第30頁
+雨夾雪	yu keq siq
+# 第32頁
+太師交椅	tha sy kau iu
+# 第34頁
+大約模張	da iaq moq tsan
+# 第34頁
+奶油花生糖	na yeu ho sen dan
+# 第34頁
+汏衣裳	da i zan
+# 第34頁
+汏衣裳作	da i zan tsoq
+# 第34頁
+汏衣裳板	da i zan pe
+# 第34頁
+汏麵筋	da min cin
+# 第34頁
+玳瑁貓	da me mau
+# 第34頁
+白脫花生糖	baq thaeq ho sen dan
+# 第35頁
+喇叭腔	la pa cian
+# 第35頁
+笡肩架	tsha cie ka
+# 第36、260頁
+惹惡	za ou
+# 第36、260頁
+拆惡	tshaq ou
+# 第36頁
+柴房	za van
+# 第36頁
+灑點子式	sa tie tsy tse
+# 第37頁
+假老戲	ka la shi
+# 第38頁
+外孫	nga san
+# 第38、105頁
+牙垠	nga khen
+# 第38頁
+牙床骨	nga zan kueq
+# 第38頁
+牙黃	nga wan
+# 第39頁
+挨模樣則	a mo yan tse
+# 第39頁
+蛤蟆	gha mo
+# 第39頁
+蟹殼黃	ha khoq wan
+# 第39頁
+鞋幫	gha pan
+# 第39頁
+鞋莊	gha tsan
+# 第40頁
+斜玉旁	zia gnioq paon
+# 第40頁
+斜王旁	zia waon paon
+# 第40頁
+爺囡五兩家頭	ya ngoe ng lian ka deu
+# 第40頁
+謝堂	zia dan
+# 第42頁
+包票	pau piau
+# 第42頁
+包車	pau tso
+# 第42頁
+包退還洋	pau te we yan
+# 第42頁
+打包票	tan pau piau
+# 第43頁
+包打聽	pau tan tin
+# 第43頁
+寶塔菜	pau taeq tse
+# 第44頁
+寶塔	pau taeq
+# 第44頁
+寶塔雲	pau taeq yun
+# 第44頁
+泡泡糖	phau phau dan
+# 第46頁
+刀口	tau keu
+# 第46頁
+毛線衫	mau sin se
+# 第46頁
+毛線褲	mau sin khou
+# 第47頁
+倒胃口	tau we keu
+# 第48頁
+討氣	thau ci
+# 第48頁
+討虛頭	thau sheu deu
+# 第49頁
+道行	dau ghen
+# 第50頁
+蘿蔔	lau boq
+# 第50頁
+蘿蔔乾	lau boq koe
+# 第50頁
+蘿蔔乾飯	lau boq koe ve
+# 第50頁
+蘿蔔梗	lau boq kan
+# 第50頁
+蘿蔔絲鉋	lau boq sy bau
+# 第50頁
+蘿蔔絲餅	lau boq sy pin
+# 第50頁
+饞癆	zau lau
+# 第52頁
+老虎勿動身	lau hou feq don sen
+# 第53頁
+招勿住	tsau feq zyu
+# 第53頁
+老伯伯	lau paq paeq
+# 第53頁
+老百腳	lau paeq ciaeq
+# 第55頁
+超下巴	tshau gho bo
+# 第57頁
+交椅	kau iu
+# 第58頁
+叫化子	kau ho tsy
+# 第59頁
+叫化甲頭	kau ho kaeq deu
+# 第59頁
+叫化雞	kau ho ci
+# 第60頁
+咬勿熱	ngau feq gniq
+# 第60頁
+嚼不動	ziaeq feq don
+# 第61頁
+扷磨	au mo
+# 第63頁
+勿要	feq iau
+# 第63頁
+鳥窠	tiau khau
+# 第64頁
+挑糞	thiau fou
+# 第64頁
+腳夫	ciaeq fu
+# 第65頁
+掉勿落	diau feq loq
+# 第67頁
+小寒	siau gho
+# 第70頁
+膠菜	ciau tshe
+# 第71頁
+澆雲	shiau yun
+# 第71頁
+蔦蘿	gniau lou
+# 第72頁
+淘湯	dau taon
+# 第73頁
+要一樣嘸一樣	iau iq ian m iq ian
+# 第74頁
+扮鬼臉	pe ciu li
+# 第74頁
+扳談	phe de
+# 第75頁
+爬起來	be chi le
+# 第75頁
+賠勿是	be feq zy
+# 第76頁
+反犬旁	fe chioe paon
+# 第76頁
+蕃茄	fe ga
+# 第77頁
+飯米糝	ve mi soe
+# 第79頁
+推冊生	the tshaeq sen
+# 第81頁
+內侄囡五	ne zeq ngoe ng
+# 第82頁
+最好勿有	tse hau feq yeu
+# 第82頁
+籃球	le jioe
+# 第83頁
+吹毛求疵	tshe mau jioe tshy
+# 第83頁
+菜花榔杵	tshe ho laon zyu
+# 第83頁
+象牙筷浪扳散絲	zian nga khue laon pe tshiaq sy
+# 第83頁
+鏟子	tshe tau
+# 第90頁
+開鈕孔	khe ngeu don
+# 第91頁
+咽勿落	ie feq loq
+# 第91頁
+眼仙人	nge si gnin
+# 第91頁
+眼睛骨碌碌轉	nge tsin koq loq loq tsoe
+# 第91頁
+眼睫毛	nge cie mau
+# 第91頁
+眼角盈盈	nge koq in in
+# 第92頁
+鹹蘿蔔乾	ghe lau boq koe
+# 第93頁
+桂花糖芋艿	kue ho daon iu naeq
+# 第93頁
+關帝廟	kue di miau
+# 第96頁
+圩田	we die
+# 第97頁
+為點啥	we tsie sa
+# 第98頁
+巴勿得	po feq teq
+# 第98頁
+彎腳	ue ciaeq
+# 第98頁
+拍牢	phaeq lau
+# 第99頁
+剪綹	tsie lieu
+# 第99頁
+罷勿來	bo feq le
+# 第99頁
+革職	kaq tseq
+# 第102頁
+多化	to ho
+# 第102頁
+螞蟻	mo mi
+# 第103頁
+差勿多	tsho feq tou
+# 第103頁
+鯧扁魚	tsho pie ng
+# 第104、198頁
+晾衣裳	laon i zaon
+# 第104頁
+茶葉	zo hiq
+# 第105頁
+花廳	ho tin
+# 第105頁
+茶垠	zo khen
+# 第107頁
+花樣	ho ian
+# 第107頁
+花紅	ho ngon
+# 第107頁
+茶廳	zo tin
+# 第108頁
+劃算	gho soe
+# 第108頁
+蝦圓	ho yo
+# 第109頁
+下巴	gho bo
+# 第109頁
+下巴饞	gho bo ze
+# 第109頁
+下襬	gho ba
+# 第109頁
+下頦	gho ge
+# 第109頁
+下頦肉	gho ge gnioq
+# 第110頁
+下腳	gho ciaeq
+# 第110頁
+搲拉勿出	o la feq tsheq
+# 第110頁
+畫押	gho iaeq
+# 第110頁
+着押	tsaeq iaeq
+# 第111頁
+半半色日	poe poe seq yiq
+# 第111頁
+搬場	poe zaon
+# 第112頁
+盤洋	boe ngian
+# 第116頁
+酸胖氣	soe paon chi
+# 第117頁
+捨被	soe bi
+# 第120頁
+勿起	feq chi
+# 第120頁
+看勿起	khoe feq chi
+# 第121頁
+岸月	ngoe gniq
+# 第121頁
+漢鄉頭	hoe laon deu
+# 第122頁
+旱船	ghoe zo
+# 第126頁
+觀音暴	kuoe in pau
+# 第128頁
+邊旁	pie paon
+# 第129、186頁
+便宜	bie gniq
+# 第133頁
+田面	di mie
+# 第133頁
+舔嘴落嗦	thie tsy loq soq
+# 第134頁
+甜蘿蔔乾	die lau boq koe
+# 第136頁
+論千人	len tshie keq
+# 第137頁
+先勿先	sie feq sie
+# 第137頁
+新鮮	sie sie
+# 第138頁
+前劉海	zie lieu he
+# 第138頁
+筅帚	sie seu
+# 第139頁
+腱子	cie tsy
+# 第141頁
+罱泥船	gnie gnie zoe
+# 第141頁
+險腳乎	shie ciaq ou
+# 第142頁
+鼻涕蟲	beq thi zoe
+# 第143頁
+匽門賊	ie men zeq
+# 第143頁
+嚥勿落	ie feq loq
+# 第143頁
+嫌鄙	ie pi
+# 第144頁
+偷珠眼	theu tsy nge
+# 第145頁
+頭頂心	deu thin sin
+# 第147頁
+留客	leu khaeq
+# 第148頁
+酒靨	tseu iq
+# 第149頁
+收盤	seu doe
+# 第149頁
+臭椿樹	tsheu tsaon zyu
+# 第149頁
+臭蟲	tsheu zoe
+# 第151頁
+枸杞子	keu ci tsy
+# 第152頁
+枸橘藜	keu ciuq liq
+# 第154頁
+舅姆	jieu n
+# 第155頁
+油汆果玉	yeu then kou gnioq
+# 第155頁
+油灰節掐	yeu huoe tsiq khaeq
+# 第156頁
+多倫盤	tou lou boe
+# 第158頁
+大頭芋艿	dou deu iu naeq
+# 第160頁
+碰膀碰腳	ban phaon ban ciaq
+# 第160頁
+糯米	nou mie
+# 第160頁
+羅圈腿	lou cioe the
+# 第162頁
+左右	tsou gheu
+# 第166頁
+梧桐樹	ngou do zyu
+# 第167頁
+火字旁	hou zy paon
+# 第167頁
+火腿店	hou te tie
+# 第168頁
+糊蒲包片	ghou bu pau be
+# 第168頁
+虎口	hou khou
+# 第169頁
+水鋪蛋	syu pu de
+# 第169頁
+禾旁程	ghou paon zen
+# 第169頁
+禾木旁	ghou moq paon
+# 第169頁
+胡蘿蔔	ghou lau boq
+# 第169頁
+黃蘿蔔	waon lau boq
+# 第170頁
+五人墓	ou zen mou
+# 第172頁
+魚鰾鰾	ng phau phau
+# 第174頁
+打圓場	tan bioe zan
+# 第174頁
+螃蜞	ban ji
+# 第175頁
+虱球	toq jieu
+# 第175頁
+針灸	ten cieu
+# 第176頁
+張大帝生日	tsan da ti san shiq
+# 第178頁
+大生日	dou san shiq
+# 第179頁
+長生果玉	zan sen kou shioq
+# 第181頁
+佒頭	an deu
+# 第182頁
+兩擔	lian the
+# 第183頁
+撐傘	tshian se
+# 第184頁
+搶親	tshian tsin
+# 第186頁
+捉姦	tsoq ke
+# 第188頁
+響勿落	shian feq loq
+# 第189頁
+向日葵	shian zeq kue
+# 第189頁
+洋芋艿	yan iu naeq
+# 第193頁
+忘記徒	maon cyu dou
+# 第194頁
+放屁	faon pi
+# 第194頁
+放屁蟲	faon phi zoe
+# 第197頁
+客堂間	kaq daon ke
+# 第198頁
+晾衣裳架子	laon i zaon ka tsy
+# 第198頁
+曬衣服	so i zaon
+# 第198、295頁
+椿頭	tsaon deu
+# 第199頁
+唱航春	tshaon aon tsen
+# 第199頁
+菖蒲	tshaon bu
+# 第200頁
+傷科	saon kou
+# 第201頁
+場化	zaon ho
+# 第203頁
+上腔	zaon cian
+# 第203頁
+搨藥	thaq yaeq
+# 第205頁
+航三	aon se
+# 第206頁
+黃鼠狼	waon tshy laon
+# 第207頁
+枉東道	waon ton dau
+# 第207頁
+枉空	uaon kho
+# 第211頁
+藤交椅	den kau iu
+# 第212頁
+板罾	pe tsen
+# 第216頁
+孫女婿	sen gniu siu
+# 第216頁
+神之乎之	zen tsy ghou tsyu
+# 第218頁
+陣頭雨	zen dou yu
+# 第220頁
+病好點則	bin hau tie tse
+# 第220頁
+病輕點則	bin chin tie tse
+# 第222頁
+拎勿清	lin feq tshin
+# 第223頁
+零售	lin zyu
+# 第224頁
+青肚皮猢猻	tshin dou bi weq sen
+# 第224頁
+青蘿蔔	tshin lau bo
+# 第226頁
+尋休思	zin heu sy
+# 第229頁
+人參蘿蔔	gnin sen lau boq
+# 第230頁
+引線眼	yin sie ngoe
+# 第230頁
+認真	gnin zen
+# 第232頁
+睏勿着	khuen feq zaq
+# 第232頁
+開水	kau syu
+# 第233頁
+和尚菱	wen zaon lin
+# 第233頁
+溫吞水	uen thou syu
+# 第234頁
+逢塵	bon zen
+# 第238頁
+鄉下人	shian gho shin
+# 第239頁
+弄勿落	lon feq loq
+# 第239頁
+鐘表師父	tson piau sy vu
+# 第239頁
+鐘表店	tson piau tie
+# 第240頁
+吃銃貨	ciq tson hou
+# 第240頁
+扦豆	tsie deu
+# 第240頁
+種菜	tson tse
+# 第240頁
+舂杵頭	son zyu deu
+# 第241頁
+出人情	tseq gnin zin
+# 第241頁
+送客	son kaq
+# 第241頁
+送親	son tsin
+# 第242頁
+公共汽車	kon gon ci tsho
+# 第242頁
+宮燈	kon ton
+# 第242頁
+工鈿	kon din
+# 第242頁
+空哉	kon tse
+# 第242頁
+空心湯糰	khon sin taon doe
+# 第243頁
+空心菜	kon sin tse
+# 第243頁
+紅白團穿	ghon baq doe tsoe
+# 第243頁
+紅莧菜	ghon shie tse
+# 第243頁
+紅蘿蔔	ghon lau bo
+# 第243頁
+蕹菜	on tse
+# 第244頁
+傭人	yon shin
+# 第244頁
+抹布	maeq pu
+# 第247頁
+塌棵菜	thaeq kou tshe
+# 第247頁
+搨片	thaeq pie
+# 第247頁
+搭便宜	thaeq bie gniq
+# 第247頁
+油搨	yeu taeq
+# 第247頁
+踏水車	daeq syu tso
+# 第248頁
+癩痢頭	laeq li deu
+# 第248頁
+癩痢頭花	laeq li deu ho
+# 第248頁
+蠟扦	laeq tsie
+# 第248頁
+踏殺螞蟻	daeq saeq mo mi
+# 第248頁
+踏渡級	daeq dou jiq
+# 第248頁
+辣粉	laeq fou
+# 第249頁
+拉丁文	laeq tin ven
+# 第249頁
+眨眼睛	saeq nge tsin
+# 第250頁
+撈水草	liau syu tsau
+# 第251頁
+夾褲	kaeq kou
+# 第251頁
+軋釵	gaeq tso
+# 第252頁
+勿超至於	feq tsau tsyu yu
+# 第252頁
+瞎尺拍	haeq tshaq paq
+# 第253頁
+捏腳	gniaeq ciaq
+# 第253頁
+捏鼻頭做夢	gniaeq beq deu tsou mon
+# 第253頁
+阿殼張	aeq koq tshan
+# 第253頁
+鴨屎臭	aeq sy tseu
+# 第253頁
+鴨蛋青	aeq de tsin
+# 第254頁
+刮辣松脆	kuaeq laeq son tse
+# 第254頁
+劃破	waeq pu
+# 第254頁
+劃破皮	waeq pu bi
+# 第254頁
+劃開	waeq ke
+# 第254頁
+滑口	waeq keu
+# 第254頁
+滑達達	waeq taeq taeq
+# 第254頁
+甩虎跳	huaeq hou tiau
+# 第254頁
+缺嘴	ciuq tsyu
+# 第256頁
+伯姆	pa m
+# 第256頁
+拍馬屁	phaq mo pi
+# 第257頁
+白湯餛飩	baq taon wen den
+# 第257頁
+白無常	baq vu laon
+# 第257頁
+白癜風	baq die fon
+# 第257頁
+白花	baq gho
+# 第257頁
+白蘿蔔	baq lau boq
+# 第257頁
+膠菜	ciau tse
+# 第257頁
+開水	ke syu
+# 第258頁
+白日撞	baq gniq ziaon
+# 第258頁
+白汁圓菜	baq tseq yoe tse
+# 第258頁
+白脫花生糖	baq taeq ho sen daon
+# 第258頁
+白葫蘆	baq weq lou
+# 第258頁
+白鐵	baq tiq
+# 第258頁
+白鐵匠	baq tiq zian
+# 第258頁
+馬口鐵	mo keu tiq
+# 第259頁
+測字	tshaq zy
+# 第259頁
+測字先生	tsaq zy sie san
+# 第259頁
+着趣	tsaq tsi
+# 第259頁
+脫白	teq baq
+# 第260頁
+利錢	li die
+# 第260頁
+柵欄	saq laeq
+# 第262頁
+客棧	khaq le
+# 第262頁
+棧房	le vaon
+# 第262頁
+腳夫	ciaq fa
+# 第263頁
+腳癬	ciaq tsie
+# 第264頁
+勃勿倒	beq feq tau
+# 第264頁
+藥片	ciaq phie
+# 第264頁
+藥王廟	yaq waon min
+# 第265頁
+勿好	feq hau
+# 第265頁
+勿對	feq te
+# 第265頁
+勿少個	feq sau keq
+# 第265頁
+勿派用場	feq pha yon lan
+# 第265頁
+勿耐煩	feq ne ve
+# 第265頁
+勿要好	feq iau hau
+# 第265頁
+物事	meq zyu
+# 第265頁
+鼻頭勿靈	beq deu feq lin
+# 第266頁
+勿上臺面	feq zaon de mie
+# 第266頁
+勿上路	feq zaon lou
+# 第266頁
+勿來三	feq le se
+# 第266頁
+勿來司	feq le sy
+# 第266頁
+勿勿少少	feq feq sau sau
+# 第266頁
+勿受用	feq zeu yon
+# 第266頁
+勿客氣	feq khaq chi
+# 第266頁
+勿平	feq bin
+# 第266頁
+勿得了	feq teq liau
+# 第266頁
+勿搭界	feq taeq ka
+# 第266頁
+勿擋風水	feq taon fon syu
+# 第266頁
+勿然	feq zoe
+# 第266頁
+勿礙	feq nge
+# 第266頁
+勿答應	feq taeq in
+# 第266頁
+勿納亨	feq neq han
+# 第266頁
+勿罷	feq bo
+# 第266頁
+勿色頭	feq seq deu
+# 第266頁
+勿行	feq ghan
+# 第266頁
+勿見得納亨	feq cie teq neq han
+# 第266頁
+勿認得	feq gnin teq
+# 第266頁
+勿識字葛	feq seq zy keq
+# 第266頁
+勿送	feq son
+# 第266頁
+勿連牽	feq lie chie
+# 第266頁
+勿適意	feq seq i
+# 第266頁
+勿錯	feq tsho
+# 第266頁
+勿關	feq kue
+# 第266頁
+勿響	feq shian
+# 第266頁
+勿鬆	feq son
+# 第266頁
+認勿得	gnin feq teq
+# 第267頁
+勿作興	feq tsoq shin
+# 第267頁
+勿入調	feq zeq diau
+# 第267頁
+勿局	feq jioq
+# 第267頁
+勿服	feq voq
+# 第267頁
+勿殻張	feq khoq tsan
+# 第267頁
+勿習上	feq ziq laon
+# 第267頁
+啄木鳥	teq moq tiau
+# 第271頁
+出檔	tsheq thaon
+# 第271頁
+出轡頭	tsheq phi deu
+# 第272頁
+吃墨水葛	ciq meq syu keq
+# 第273頁
+式氣	seq ci
+# 第274頁
+侄囡五	zeq ngoe ng
+# 第274頁
+葛賢墓	keq ye mou
+# 第277頁
+黑市	heq tsy
+# 第277頁
+黑無常	heq vu laon
+# 第279頁
+滴水	miq syu
+# 第280頁
+笛膜	diq mo
+# 第280頁
+踢手旁	thiq seu paon
+# 第281頁
+柞樹	zaeq zyu
+# 第281頁
+立勿直	liq feq zeq
+# 第282頁
+只管	tsiq kuoe
+# 第283頁
+七勿搭八	tshiq feq taeq poq
+# 第283頁
+七勿老欠	tshiq feq lau chie
+# 第283頁
+七勿老牽	tshiq feq lau chie
+# 第283頁
+七顛八倒	tshiq tin poq tau
+# 第284頁
+蓆枕衣	ziq tshen i
+# 第284頁
+雪猢猻	siq weq sen
+# 第286頁
+喫老泡	chiq lau pau
+# 第286頁
+喫蘿蔔乾飯	chiq lau boq koe ve
+# 第287頁
+喫生鴉片煙	chiq san ia pie ie
+# 第288頁
+熱此頗燙	gniq tshy phu taon
+# 第289頁
+太陽帶枷	tha yan ta yun
+# 第290頁
+一口鐘	iq keu tson
+# 第290頁
+一干子	iq koe tsy
+# 第290頁
+一萬二千個	iq me lian tshie keq
+# 第290頁
+一點一畫	iq tie iq waeq
+# 第291頁
+一刮兩響	iq kuaeq lian shiaon
+# 第291頁
+一問三勿知	iq men se feq tsyu
+# 第291頁
+一沓	iq deq
+# 第291頁
+一畫	iq waeq
+# 第291頁
+一眨眼	iq saeq nge
+# 第292頁
+骨肉旁	kueq gnioq paon
+# 第293頁
+猢猻	weq sen
+# 第293頁
+葫蘆	weq lou
+# 第296頁
+茉莉花	moq li ho
+# 第298頁
+落檻	loq ke
+# 第298頁
+鹿茸	loq yon
+# 第299頁
+甪直蘿蔔	loq zeq lau boq
+# 第300頁
+粥糝	tsoq soe
+# 第300頁
+足球	tsoq jioe
+# 第301頁
+一簇堆	iq tsoq te
+# 第301頁
+作文本	tsoq ven bu
+# 第301頁
+作文簿	tsoq ven ben
+# 第301頁
+束腰帶	tshoq iau ta
+# 第302頁
+叔接嫂	soq tsiq seu
+# 第303頁
+鑿着為數	zoq zoq we sou
+# 第303頁
+閣樓	koq lou
+# 第305頁
+肉勿爛	gnioq feq le
+# 第305頁
+肉勿酥	gnioq feq sou
